@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Journal & Blog</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
+</head>
+<body>
+    
+<div class="container">
+    <header>
+      <h1>My Personal Journal</h1>
+      <p>Capture your thoughts, ideas, and daily reflections.</p>
+    </header>
+
+    <main>
+        <section class="form-section">
+        <h2 id="form-heading">Create a New Post</h2>
+        <form id="post-form" novalidate>
+          <div class="form-group">
+            <label for="post-title">Post Title</label>
+            <input type="text" id="post-title" placeholder="Enter a catchy title..." required />
+            <span class="error-message" id="title-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="post-content">Post Content</label>
+            <textarea id="post-content" rows="5" placeholder="Write your thoughts here..." required></textarea>
+            <span class="error-message" id="content-error"></span>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" id="submit-btn" class="btn btn-primary">Publish Post</button>
+            <button type="button" id="cancel-edit-btn" class="btn btn-secondary hidden">Cancel Edit</button>
+          </div>
+        </form>
+      </section>
+
+
+</body>
+</html>
