@@ -1,0 +1,202 @@
+@import url('https://googleapis.com');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Nunito Sans", sans-serif;
+  background-color: #f7f3eb;
+  color: #3e2723;
+  font-size: 1rem;
+  line-height: 1.6;
+  padding: 2rem 1rem;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+header h1 {
+  font-family: "Lora", serif;
+  font-size: 2.3rem;
+  color: #4e342e;
+}
+
+header p {
+  color: #795548;
+  font-size: 1.05rem;
+}
+
+section {
+  background: #ffffff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border-top: 4px solid #daa520;
+  box-shadow: 0 2px 6px #d7ccc8;
+  margin-bottom: 2rem;
+}
+
+h2 {
+  font-family: "Lora", serif;
+  margin-bottom: 1rem;
+  color: #4e342e;
+  font-size: 1.45rem;
+}
+
+.form-group {
+  margin-bottom: 1.2rem;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+  color: #5d4037;
+}
+
+input[type="text"],
+textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #bcaaa4;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+  color: #3e2723;
+  transition: border-color 0.2s;
+}
+
+input[type="text"]:focus,
+textarea:focus {
+  outline: none;
+  border-color: #008080;
+}
+
+.error-message {
+  display: block;
+  color: #e53e3e;
+  font-size: 0.875rem;
+  margin-top: 0.35rem;
+  min-height: 1.25rem;
+}
+
+.form-actions {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.btn {
+  padding: 0.65rem 1.25rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-family: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-primary {
+  background-color: #008080;
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background-color: #006666;
+}
+
+.btn-secondary {
+  background-color: #d7ccc8;
+  color: #3e2723;
+}
+
+.btn-secondary:hover {
+  background-color: #bcaaa4;
+}
+
+.btn-edit {
+  background-color: #daa520;
+  color: #3e2723;
+  padding: 0.4rem 0.85rem;
+  font-size: 0.875rem;
+}
+
+.btn-edit:hover {
+  background-color: #b8860b;
+  color: #ffffff;
+}
+
+.btn-delete {
+  background-color: #f56565;
+  color: #ffffff;
+  padding: 0.4rem 0.85rem;
+  font-size: 0.875rem;
+}
+
+.btn-delete:hover {
+  background-color: #c53030;
+}
+
+.hidden {
+  display: none;
+}
+
+.posts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.post-card {
+  border: 1px solid #d7ccc8;
+  border-left: 4px solid #008080;
+  border-radius: 6px;
+  padding: 1.25rem;
+  background-color: #fcfaf5;
+}
+
+.post-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.5rem;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.post-title {
+  font-family: "Lora", serif;
+  font-size: 1.25rem;
+  color: #4e342e;
+}
+
+.post-timestamp {
+  font-size: 0.8rem;
+  color: #795548;
+}
+
+.post-content {
+  color: #3e2723;
+  white-space: pre-wrap;
+  margin-bottom: 1rem;
+}
+
+.post-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.empty-state {
+  text-align: center;
+  color: #795548;
+  padding: 2rem 0;
+}
