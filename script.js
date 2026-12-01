@@ -181,4 +181,8 @@ function handlePostActions(event) {
     }
   }
 }
-
+postForm.addEventListener("submit", handleFormSubmit);
+postsContainer.addEventListener("click", handlePostActions);
+cancelEditBtn.addEventListener("click", resetFormState);
+loadPostsFromStorage();
+renderPosts();
